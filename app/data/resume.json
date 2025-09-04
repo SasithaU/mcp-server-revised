@@ -1,0 +1,33 @@
+{
+  "name": "Sasitha Udara Herath",
+  "email": "sasitaherath@gmail.com",
+  "summary": "Software Engineer with ERP and POS experience.",
+  "experience": [
+    {
+      "company": "Nexeyo Solutions",
+      "role": "Software Engineer Trainee",
+      "start": "2024-05",
+      "end": "2024-11",
+      "responsibilities": [
+        "Built ERP features with React & MUI",
+        "Integrated components with REST APIs",
+        "Fixed issues and bugs"
+      ],
+      "tech": ["React", "MUI", "Spring", "Swagger", "SQL", "JIRA", "GitLab"]
+    },
+    {
+      "company": "Endless Raven Pvt Ltd",
+      "role": "Software Engineer Intern",
+      "start": "2024-10",
+      "end": "2025-03",
+      "responsibilities": [
+        "Built POS features with React & Tailwind CSS",
+        "Integrated components with APIs",
+        "Fullstack developement with Next.js",
+        "Designed and developed a website for a client using Next.js"
+      ],
+      "tech": ["Next.js", "React", "Node.js", "Tailwind CSS", "Prisma", "MySQL", "GitHub", "Firebase", "Express.js", "PostgreSQL"]
+    }
+  ],
+  "skills": [ "Next.js", "React", "Node.js", "Prisma", "MySQL", "TypeScript", "Git", "HTML", "CSS", "Tailwind CSS", "MUI", "Java", "SQLite", "Firebase", "GitHub", "GitLab", "JIRA", "Swagger", "Figma", "Agile Methodologies"  ]
+}
